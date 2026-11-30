@@ -212,9 +212,9 @@ export default function ImportPage() {
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2 rounded-lg border border-border bg-elevated px-3 py-2">
-            <span className="text-xs text-fg-muted">Webhook URL:</span>
-            <code className="font-num flex-1 overflow-x-auto text-xs text-fg">
+          <div className="flex min-w-0 flex-wrap items-center gap-2 rounded-lg border border-border bg-elevated px-3 py-2">
+            <span className="shrink-0 text-xs text-fg-muted">Webhook URL:</span>
+            <code className="font-num min-w-0 flex-1 overflow-x-auto text-xs text-fg">
               {batchWebhookUrl}
             </code>
             <Button

@@ -1,8 +1,14 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { AppShell } from '@/components/layout/app-shell';
 import { AstryxProvider } from '@/components/layout/astryx-provider';
 import { PreferencesProvider } from '@/lib/preferences-context';
 import './globals.css';
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+};
 
 export const metadata: Metadata = {
   title: 'TrackDailyTrade — Trading Journal & Analytics',
@@ -38,7 +44,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
-      <body className="min-h-screen bg-canvas font-sans text-fg">
+      <body className="min-h-screen overflow-x-clip bg-canvas font-sans text-fg">
         <PreferencesProvider>
           <AstryxProvider>
             <AppShell>{children}</AppShell>

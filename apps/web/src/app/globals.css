@@ -107,6 +107,11 @@
     border-color: var(--border-subtle);
   }
 
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   body {
     background-color: var(--bg-canvas);
     color: var(--fg-primary);
@@ -239,4 +244,12 @@
 .font-num {
   font-family: var(--font-family-code, 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace);
   font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
